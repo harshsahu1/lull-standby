@@ -20,7 +20,7 @@ plus live tiles for the web pages you keep coming back to.
 - 🎨 **Five looks**, each with its own type, layout and animated scene
 
 | Stillwater | Ink & Paper |
-| --- | --- |
+| :---: | :---: |
 | ![Stillwater look](docs/stillwater.jpg) | ![Ink & Paper look](docs/ink.jpg) |
 | **Terminal Garden** | **Console** |
 | ![Terminal Garden look](docs/terminal.jpg) | ![Console look](docs/console.jpg) |

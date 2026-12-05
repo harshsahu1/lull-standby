@@ -1,0 +1,13 @@
+// Code signing for your own Apple account.
+//
+// Your team ID goes in Config/Local.xcconfig, which git ignores. install-ipad.sh
+// writes it the first time it runs. To do it yourself, create that file with:
+//
+//   DEVELOPMENT_TEAM = ABCDE12345
+//
+// Bundle IDs are unique across all Apple accounts, so the default one ends in your
+// team ID. Set PRODUCT_BUNDLE_IDENTIFIER in Local.xcconfig to choose your own.
+
+PRODUCT_BUNDLE_IDENTIFIER = app.lullstandby.ipad.$(DEVELOPMENT_TEAM)
+
+#include? "Local.xcconfig"

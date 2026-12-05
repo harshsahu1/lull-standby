@@ -1,0 +1,29 @@
+
+.breath .sh-seg{align-self:center}
+</style>
+
+<main id="board" aria-label="Lull standby board"></main>
+
+<div class="breath" id="breath" role="dialog" aria-modal="true" aria-labelledby="brTitle" hidden>
+  <h2 class="sr" id="brTitle">Breathing</h2>
+  <div class="br-orbw"><div class="br-orb" data-orb></div><span class="br-n" data-b="br-n" aria-hidden="true"></span></div>
+  <p class="br-phase" data-b="br-phase" aria-live="polite">Box breathing</p>
+  <p class="br-hint" data-b="br-hint">In 4 · hold 4 · out 4 · hold 4</p>
+  <div class="sh-seg" role="group" aria-label="Breathing pattern">
+    <button type="button" data-act="br-pat" data-pat="box">Box</button><button type="button" data-act="br-pat" data-pat="478">4-7-8</button><button type="button" data-act="br-pat" data-pat="even">Even</button>
+  </div>
+  <div class="br-row">
+    <button type="button" class="sh-btn sh-pri" data-act="br-go" data-inline data-b="br-go">Start</button>
+    <button type="button" class="sh-btn" data-act="br-close">Done</button>
+  </div>
+</div>
+
+<dialog class="sheet" id="sheet" aria-label="Settings"></dialog>
+<div class="dim" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="bookPick" accept=".epub,.txt,application/epub+zip,text/plain" hidden>
+<input type="file" id="audioPick" accept="audio/*" multiple hidden>
+
+<script>
+(() => {
+'use strict';
